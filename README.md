@@ -1,16 +1,83 @@
-# React + Vite
+# 🛍️ E-Commerce App React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+تطبيق متجر إلكتروني حديث مبني بـ **React** و **Vite**، يوفر تجربة تسوق سلسة وسهلة الاستخدام.
 
-Currently, two official plugins are available:
+## ✨ المميزات
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🛒 **سلة التسوق**: إضافة وحذف المنتجات وإدارة الكمية
+- ❤️ **قائمة المفضلة**: حفظ المنتجات المفضلة للمشتري
+- 🔍 **البحث المتقدم**: البحث عن المنتجات بكفاءة
+- 🌙 **وضع مظلم**: تبديل سهل بين الوضع الفاتح والمظلم
+- 📱 **تصميم متجاوب**: واجهة تعمل على جميع الأجهزة
+- ⚡ **أداء عالي**: بناء سريع مع Vite و React
 
-## React Compiler
+## 🛠️ التكنولوجيا المستخدمة
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 18**: مكتبة الواجهات الأمامية
+- **Vite**: أداة البناء السريعة
+- **Context API**: إدارة الحالة العامة
+- **CSS Modules**: تصميم موديولي
+- **ESLint**: فحص جودة الكود
 
-## Expanding the ESLint configuration
+## 📂 هيكل المشروع
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+├── components/      # مكونات React
+│   ├── Navbar.jsx
+│   ├── ProductList.jsx
+│   ├── ProductCard.jsx
+│   ├── Cart.jsx
+│   ├── Likes.jsx
+│   ├── Footer.jsx
+│   └── ...
+├── context/        # إدارة الحالة
+│   ├── CartContext.jsx
+│   ├── LikesContext.jsx
+│   ├── SearchContext.jsx
+│   └── ThemeContext.jsx
+├── App.jsx
+└── index.css
+```
+
+## 🚀 البدء السريع
+
+### المتطلبات
+- Node.js (14.0 أو أحدث)
+- npm أو yarn
+
+### التثبيت
+
+```bash
+# استنساخ المشروع
+git clone https://github.com/AsmaaMostafaTech/luxury-fakestore.git
+
+# الذهاب إلى المشروع
+cd ecommerce-app-react
+
+# تثبيت المكتبات
+npm install
+```
+
+### التشغيل
+
+```bash
+# تشغيل السيرفر في وضع التطوير
+npm run dev
+
+# البناء للإنتاج
+npm run build
+
+# معاينة البناء
+npm run preview
+```
+
+## 📝 ملاحظات المطور
+
+- استخدام **Context API** لإدارة الحالة بدلاً من Redux
+- جميع المكونات تستخدم **React Hooks**
+- أداء الأداة محسّنة باستخدام **Vite**
+
+## 📄 الترخيص
+
+هذا المشروع مرخص تحت MIT License
